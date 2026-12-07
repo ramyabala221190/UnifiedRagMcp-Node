@@ -1,4 +1,6 @@
-npm i --save express cors @google/genai compute-cosine-similarity
+# Install packages
+
+npm i --save express cors @google/genai
 
 npm i --save-dev @types/express @types/cors typescript
 

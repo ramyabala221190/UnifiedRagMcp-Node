@@ -14,7 +14,6 @@
     "@modelcontextprotocol/client": "^2.4.0",
     "@modelcontextprotocol/node": "^2.1.2",
     "@modelcontextprotocol/server": "^2.4.0",
-    "compute-cosine-similarity": "^1.1.0",
     "cors": "^2.8.6",
     "express": "^5.2.1",
     "mongoose": "^9.13.0",
