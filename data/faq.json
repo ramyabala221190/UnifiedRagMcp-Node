@@ -1,0 +1,18 @@
+[
+    {
+      "id": 1,
+      "question": "What is this service?",
+      "answer": "This is a dummy FAQ JSON block used for testing and development."
+    },
+    {
+      "id": 2,
+      "question": "How do I use this data?",
+      "answer": "You can copy and paste this JSON snippet directly into your mock API or front-end project."
+    },
+    {
+      "id": 3,
+      "question": "Is this free to use?",
+      "answer": "Yes, this placeholder data is free for testing, prototyping, and educational use."
+    }
+  ]
+

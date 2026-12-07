@@ -1,0 +1,28 @@
+{
+  "name": "ai-chat-backend",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "type": "module",
+  "author": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --env-file=.env --watch src/server.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^2.17.0",
+    "@modelcontextprotocol/client": "^2.4.0",
+    "@modelcontextprotocol/node": "^2.1.2",
+    "@modelcontextprotocol/server": "^2.4.0",
+    "compute-cosine-similarity": "^1.1.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "mongoose": "^9.13.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "typescript": "^7.0.2"
+  }
+}
