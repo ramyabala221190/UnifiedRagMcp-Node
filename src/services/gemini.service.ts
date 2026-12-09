@@ -107,7 +107,7 @@ class GeminiService {
   async fetchAllConversations() {
     try {
       console.log("fetching all conversations");
-      const allConversations: HydratedDocument<IConversation>[] | null = await conversationModel.find({}, { _id: 1, messages: 1, title: 1 });
+      const allConversations: HydratedDocument<IConversation>[] | null = await conversationModel.find({}, { _id: 1, messages: 1, title: 1 }).sort({updatedAt:-1});
       if (allConversations) {
         return allConversations.map(x => x.toObject());
       }
